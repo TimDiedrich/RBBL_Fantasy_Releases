@@ -23,4 +23,4 @@ Found a bug or having trouble installing? Open an issue in the **[Issues](https:
 
 ## License
 
-This software is proprietary and closed-source. See [LICENSE](LICENSE) for usage terms.
+This software is proprietary and closed-source. See [LICENSE](LICENSE.md) for usage terms.
